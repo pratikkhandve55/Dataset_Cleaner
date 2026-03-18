@@ -13,7 +13,7 @@ A Streamlit web application that allows users to upload, inspect, clean, and dow
 - Reset to original data at any time
 ## deployed link 
 
-link -  http://172.20.10.5:8501 
+link -  https://datasetcleaner-uiafrahhxuii3qzqckc9mm.streamlit.app/
 
 ### Upload section
 ![upload Page](screenshots/uploadpage.png)
