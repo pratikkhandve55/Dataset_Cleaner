@@ -1,0 +1,15 @@
+Name,Age,City,Salary,Department
+Alice,28,Mumbai,50000,Engineering
+Bob,,Delhi,60000,Marketing
+Charlie,35,Mumbai,,Engineering
+Alice,28,Mumbai,50000,Engineering
+David,40,Bangalore,80000,
+Eve,22,,45000,HR
+Frank,30,Delhi,70000,Marketing
+Bob,,Delhi,60000,Marketing
+Grace,27,Chennai,55000,Engineering
+,45,Hyderabad,90000,Management
+Henry,32,Mumbai,65000,
+Iris,29,Delhi,,HR
+Alice,28,Mumbai,50000,Engineering
+Jack,38,Bangalore,75000,Management
