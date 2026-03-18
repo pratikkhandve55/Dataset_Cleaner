@@ -15,6 +15,14 @@ A Streamlit web application that allows users to upload, inspect, clean, and dow
 
 link -  http://172.20.10.5:8501 
 
+### Upload section
+![upload Page](screenshots/uploadpage.png)
+
+### missing values 
+ ![upload page] (screenshots/missingval.png)
+  
+### download Cleaned File
+  ![download cleaned file]  (screenshots/download.png)
 ## Project Structure
 
 ```
@@ -30,12 +38,5 @@ data_cleaning_app/
 └── sample_data/
     └── sample.csv          # Dirty sample file for testing
 
-### Upload section
-![upload Page](screenshots/uploadpage.png)
 
-### missing values 
- ![upload page] (screenshots/missingval.png)
-  
-### download Cleaned File
-  ![download cleaned file]  (screenshots/download.png)
   
