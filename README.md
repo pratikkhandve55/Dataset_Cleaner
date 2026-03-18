@@ -19,10 +19,10 @@ link -  http://172.20.10.5:8501
 ![upload Page](screenshots/uploadpage.png)
 
 ### missing values 
- ![upload page] (screenshots/missingval.png)
+ ![upload page](screenshots/missingval.png)
   
 ### download Cleaned File
-  ![download cleaned file]  (screenshots/download.png)
+  ![download cleaned file](screenshots/download.png)
 ## Project Structure
 
 ```
